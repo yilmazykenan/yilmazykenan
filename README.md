@@ -8,7 +8,7 @@
 #### Selected publications (8)
 
 | Year | Paper &amp; authors | Source | Links |
-| :--- | :--- | :--- |
+| :--- | :--- | :--- | :--- |
 | <sub>2026</sub> | <sub>**[Recovering order statistics from count moments on a finite grid](https://github.com/yilmazykenan/rankRecovery)**</sub><br><sub>Y. Kenan Yılmaz</sub> | <sub>[Lean 4 proof](https://github.com/yilmazykenan/rankRecovery/blob/main/RankRecovery.lean)</sub> | <sub>[PDF](https://github.com/yilmazykenan/rankRecovery/raw/refs/heads/main/RankRecovery.pdf)&nbsp;·&nbsp;[TeX](https://github.com/yilmazykenan/rankRecovery/blob/main/RankRecovery.tex)&nbsp;·&nbsp;[Cite](https://github.com/yilmazykenan/yilmazykenan/blob/main/CITATIONS.md#rankrecovery)</sub> |
 | <sub>2026</sub> | <sub>**[Cumulants of the centered uniform distribution in Lean 4](https://github.com/yilmazykenan/uniformCumulants)**</sub><br><sub>Y. Kenan Yılmaz</sub> | <sub>[Lean 4 (ZIP)](https://yilmazykenan.github.io/UniformCumulants-1.1.0.zip)</sub> | <sub>[PDF](https://yilmazykenan.github.io/uniformCumulants.pdf)&nbsp;·&nbsp;[TeX](https://yilmazykenan.github.io/uniformCumulants.tex)&nbsp;·&nbsp;[Cite](https://github.com/yilmazykenan/yilmazykenan/blob/main/CITATIONS.md#uniformcumulants)</sub> |
 | <sub>2026</sub> | <sub>**[Generalized DCCQ: From Binary Quotients to Multinomial Simplex Geometry and Critical-Strip Coordinates](https://arxiv.org/abs/2609.17899)**</sub><br><sub>Y. Kenan Yılmaz</sub> | <sub>arXiv:2609.17899</sub> | <sub>[PDF](https://arxiv.org/pdf/2609.17899)&nbsp;·&nbsp;[Cite](https://github.com/yilmazykenan/yilmazykenan/blob/main/CITATIONS.md#dccq)</sub> |
